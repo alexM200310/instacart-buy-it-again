@@ -70,6 +70,7 @@ jupyter nbconvert --to notebook --execute "python files/analysis.ipynb" --output
 **Option B — PostgreSQL**
 
 Set `INSTACART_DB_URL` to a valid SQLAlchemy connection URL for your populated Instacart PostgreSQL database. Do not commit passwords or connection strings containing credentials.
+Connection URL format: `postgresql+psycopg://USER:PASSWORD@localhost:5432/instacart` (replace the placeholders with your own credentials; URL-encode special characters in the password).
 
 Then run:
 
