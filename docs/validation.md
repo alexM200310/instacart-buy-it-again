@@ -29,6 +29,7 @@ Independently validate the Instacart product reorder analysis by executing SQL q
 | SQL 08: Top-20 average reorder rate | 84.46% |
 | SQL 09: Top-20 average reorder rate (1,000+ purchases) | 84.39% (reported by Alex; pending independent verification) |
 | Overall vs. top-20 comparison (SQL 04 and SQL 08, 500+ purchases) | 53.08% vs. 84.46%; difference of 31.39 percentage points |
+| Independent department-capped top-20 check (500+ purchases, max 2 per department) | 20 products; 12 departments; 80.81% mean reorder rate |
 
 ## 3. Key Findings
 
@@ -64,9 +65,9 @@ The calculated difference using unrounded rates is 31.39 percentage points.
 
 - Results reflect the SQL queries executed locally. Exact correspondence with the original repository SQL files has not yet been independently confirmed.
 - Top-20 department composition and ranking overlap were checked during the interactive validation session.
-- The department-capped comparison remains pending coordination with Alex.
-- Query outputs have not yet been exported into separate evidence files.
-
+- The department-capped top-20 comparison was independently checked in DBeaver using the 500-purchase minimum and a maximum of two products per department. The result was 20 products across 12 departments, with an unweighted mean reorder rate of 80.81%.
+- The department-capped validation summary was exported to `Capped_top20_validation.csv` and saved locally in Downloads; it has not yet been committed to the repository.
+  
 ## 6. Conclusion
 
 The executed SQL checks reproduced the team's preliminary numerical findings, including the product eligibility counts, reorder rates, ranking overlap, and top-20 comparison.
