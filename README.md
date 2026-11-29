@@ -22,12 +22,12 @@ This project ranks products by **how often people buy them again** and recommend
 
 ## Results
 
-> Fill this in after running `src/analyze.py`.
-
-- The top 20 products are reordered **[X]%** of the time, vs. **[Y]%** for the average product.
-- **[N] of 20** products stay in the list when the floor rises to 1,000 purchases.
-- The pure top 20 is dominated by milk and half-and-half (**[14] of 20**). Capping the list at 2 products per department covers **[D]** departments and costs **[P]** percentage points of reorder rate.
-- Recommendation: ** Feature the capped list of 20 products, with a maximum of 2 products per department and a minimum of 500 historical purchases per product in "Buy It Again" for a one-quarter pilot.**
+- The original top 20 products have an unweighted mean reorder rate of **84.46%**, compared with **53.08%** across eligible products (500+ purchases).
+- **18 of 20** products remain in the original top 20 when the purchase threshold increases to 1,000.
+- **14 of 20** products in the original ranking belong to the dairy eggs department.
+- The department-capped top 20 (maximum two products per department) covers **12 departments** with an unweighted mean reorder rate of **80.81%**, a decrease of **3.65 percentage points** from the original top 20.
+  
+- **Recommendation:** Feature the department-capped list using the 500-purchase minimum in the one-quarter "Buy It Again" pilot.
 
 ---
 
