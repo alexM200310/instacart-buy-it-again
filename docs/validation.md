@@ -27,9 +27,8 @@ Independently validate the Instacart product reorder analysis by executing SQL q
 | SQL 06: Dairy eggs products in top 20 | 14 |
 | SQL 07: Products shared between top-20 rankings | 18 of 20 (90%) |
 | SQL 08: Top-20 average reorder rate | 84.46% |
-| SQL 09: Overall average reorder rate | 53.08% |
-| SQL 09: Top-20 average reorder rate | 84.46% |
-| SQL 09: Difference | 31.39 percentage points |
+| SQL 09: Top-20 average reorder rate (1,000+ purchases) | 84.39% (reported by Alex; pending independent verification) |
+| Overall vs. top-20 comparison (SQL 04 and SQL 08, 500+ purchases) | 53.08% vs. 84.46%; difference of 31.39 percentage points |
 
 ## 3. Key Findings
 
