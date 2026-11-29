@@ -22,12 +22,12 @@ This project ranks products by **how often people buy them again** and recommend
 
 ## Results
 
-> Fill this in after running `src/analyze.py`.
-
-- The top 20 products are reordered **[X]%** of the time, vs. **[Y]%** for the average product.
-- **[N] of 20** products stay in the list when the floor rises to 1,000 purchases.
-- The pure top 20 is dominated by milk and half-and-half (**[14] of 20**). Capping the list at 2 products per department covers **[D]** departments and costs **[P]** percentage points of reorder rate.
-- Recommendation: ** Feature the capped list of 20 products, with a maximum of 2 products per department and a minimum of 500 historical purchases per product in "Buy It Again" for a one-quarter pilot.**
+- The original top 20 products have an unweighted mean reorder rate of **84.46%**, compared with **53.08%** across eligible products (500+ purchases).
+- **18 of 20** products remain in the original top 20 when the purchase threshold increases to 1,000.
+- **14 of 20** products in the original ranking belong to the dairy eggs department.
+- The department-capped top 20 (maximum two products per department) covers **12 departments** with an unweighted mean reorder rate of **80.81%**, a decrease of **3.65 percentage points** from the original top 20.
+  
+- **Recommendation:** Feature the department-capped list using the 500-purchase minimum in the one-quarter "Buy It Again" pilot.
 
 ---
 
@@ -41,21 +41,60 @@ pip install -r requirements.txt
 
 ## Data load
 
-_To be completed by Morgan: restore the database backup in DBeaver, then run the files in `sql files/`. List the expected row counts._
+The full Instacart dataset is not committed to this repository because of its size. Two data-loading options are supported:
+
+**Option A — CSV files**
+
+1. Download the *Instacart Market Basket Analysis* dataset from Kaggle.
+2. Extract the files and place `products.csv` and `order_products__prior.csv` (or `order_products_prior.csv`) in `data/`.
+3. Place `aisles.csv` and `departments.csv` in `data/`, or use the copies already provided in `instacart dataset/`.
+
+**Option B — PostgreSQL**
+
+Use a populated PostgreSQL database containing the tables `instacart.products`, `instacart.order_products_prior`, `instacart.aisles`, and `instacart.departments`. A database backup link is provided in the `.dump File` section below. Backup accessibility and restoration from scratch have not yet been independently verified.
+
+The notebook uses PostgreSQL when the `INSTACART_DB_URL` environment variable is set; otherwise, it reads the local CSV files. The scripts in `sql files/` are analysis and validation queries, not database-loading scripts.
 
 ## Run the analysis
 
-_To be completed by Alex: which file to run, in what order._
+Run the notebook from the repository root after installing dependencies and preparing the data.
+
+**Option A — CSV files**
+
+With the required CSV files in `data/`, run:
+
+```bash
+jupyter nbconvert --to notebook --execute "python files/analysis.ipynb" --output analysis_executed.ipynb
+```
+
+**Option B — PostgreSQL**
+
+Set `INSTACART_DB_URL` to a valid SQLAlchemy connection URL for your populated Instacart PostgreSQL database. Do not commit passwords or connection strings containing credentials.
+Connection URL format: `postgresql+psycopg://USER:PASSWORD@localhost:5432/instacart` (replace the placeholders with your own credentials; URL-encode special characters in the password).
+
+Then run:
+
+```bash
+jupyter nbconvert --to notebook --execute "python files/analysis.ipynb" --output analysis_executed.ipynb
+```
+
+The notebook generates CSV tables and PNG charts in `outputs/`. On November 29, 2026, the PostgreSQL workflow ran successfully from a fresh clone (exit code 0) and reproduced the reported results. The CSV-only workflow and backup restoration from scratch have not yet been independently tested.
 
 ## Where results live
 
--'outputs/top20_pure.csv' - The pure top-20 product list, supporting the 84.46% average reorder rate.
--'outputs/top20_capped.csv' - The top 20 products selected with a maximum of 2 per department, supporting the 80.81% average reorder rate.
--'outputs/eligible_population.csv' - Eligible products and their reorder rates, supporting the 53.08% baseline average.
--'outputs/department-mix.csv' - Department composition of the shortlists, supporting the 14 dairy and eggs products in the pure list and 12 departments in the capped list. 
--'outputs/list_comparison.csv' - Comparison of the pure and capped list, supporting the 3.65-percentage-point difference.
--'outputs/stability_check_summary.csv' - Summary of the 500 versus 1000 purchase threshold comparison, including the 18-of-20 overlap for the pure list.
--'outputs/stability_check_details.csv' - Product-level details showing which products enter or leave each shortlist when the threshold changes.
+The notebook generates the following files in `outputs/`:
+
+- `results_summary.csv` — Key project metrics and their supporting notebook sections.
+- `eligible_population.csv` — Eligible product counts and baseline reorder rates at the 500- and 1,000-purchase thresholds.
+- `top20_pure.csv` — Original top 20 products, supporting the 84.46% average and 14 dairy eggs products.
+- `top20_capped.csv` — Department-capped top 20, supporting the 80.81% average and 12 departments represented.
+- `department_mix.csv` — Department composition of the product shortlists.
+- `list_comparison.csv` — Comparison of the original and capped lists, including the 3.65-percentage-point difference.
+- `stability_check_summary.csv` — Results at the 1,000-purchase threshold, including 18 of 20 original products retained and 14 of 20 capped products retained.
+- `stability_check_detail.csv` — Product-level changes between the 500- and 1,000-purchase rankings.
+- `top5_by_department.csv` — Additional high-ranking products within each department.
+
+Figures `fig1_top20_pure.png` through `fig4_reorder_rate_distribution.png` visualize the rankings, department composition, and reorder-rate distribution.
 
 ## Repo layout
 
@@ -65,7 +104,7 @@ instacart-buy-it-again/
 ├── data/             local data only (not committed)
 ├── outputs/          generated tables and charts
 ├── sql files/        SQL data pulls
-├── src/              Python analysis code
+├── python files/    Python analysis notebook (analysis.ipynb)
 ├── README.md
 └── requirements.txt
 ```
