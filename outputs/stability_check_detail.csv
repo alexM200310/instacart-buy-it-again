@@ -1,0 +1,49 @@
+list,product_id,product_name,department,n_purchases,reorder_rate,in_list_at_500,in_list_at_1000
+pure,9292,Half And Half Ultra Pasteurized,dairy eggs,2921,86.17,True,True
+pure,45504,Whole Organic Omega 3 Milk,dairy eggs,9108,86.02,True,True
+pure,43394,Organic Lactose Free Whole Milk,dairy eggs,8477,85.9,True,True
+pure,5514,Organic Homogenized Whole Milk,dairy eggs,3970,85.77,True,True
+pure,47231,Ultra-Purified Water,beverages,1489,85.76,True,True
+pure,29447,"Milk, Organic, Vitamin D",dairy eggs,20198,85.43,True,True
+pure,38689,Organic Reduced Fat Milk,dairy eggs,35663,85.07,True,True
+pure,34197,Goat Milk,dairy eggs,5185,85.0,True,True
+pure,24852,Banana,produce,472565,84.35,True,True
+pure,31720,Organic  Whole Milk,dairy eggs,9842,84.12,True,True
+pure,39180,Organic Lowfat 1% Milk,dairy eggs,14869,83.99,True,True
+pure,24521,Lowfat Goat Milk,dairy eggs,1159,83.87,True,True
+pure,35649,Alkalized Water,beverages,582,83.85,True,False
+pure,2748,Organic Reduced Fat Omega-3 Milk,dairy eggs,5159,83.83,True,True
+pure,13166,"Organic Milk Reduced Fat, 2% Milkfat",dairy eggs,12737,83.75,True,True
+pure,20940,Organic Low Fat Milk,dairy eggs,8438,83.43,True,True
+pure,13128,Purified Alkalkine Water with Minerals pH10,beverages,728,83.38,True,False
+pure,13176,Bag of Organic Bananas,produce,379450,83.26,True,True
+pure,36011,Organic Fat Free Milk,dairy eggs,26591,83.18,True,True
+pure,1157,Wheat Sandwich Bread,bakery,1031,83.12,True,True
+pure,27845,Organic Whole Milk,dairy eggs,137905,83.04,False,True
+pure,38928,0% Greek Strained Yogurt,dairy eggs,13238,82.78,False,True
+capped,9292,Half And Half Ultra Pasteurized,dairy eggs,2921,86.17,True,True
+capped,45504,Whole Organic Omega 3 Milk,dairy eggs,9108,86.02,True,True
+capped,47231,Ultra-Purified Water,beverages,1489,85.76,True,True
+capped,24852,Banana,produce,472565,84.35,True,True
+capped,35649,Alkalized Water,beverages,582,83.85,True,False
+capped,13176,Bag of Organic Bananas,produce,379450,83.26,True,True
+capped,1157,Wheat Sandwich Bread,bakery,1031,83.12,True,True
+capped,35470,Water Mineral,beverages,2244,82.66,False,True
+capped,31651,Extra Fancy Unsalted Mixed Nuts,snacks,9709,81.77,True,True
+capped,14702,Maple Honey Ham,deli,4109,81.26,True,True
+capped,13560,A+ Cinnamon Sweet Potato Pancakes,frozen,2547,80.92,True,True
+capped,3896,Organic Honey Sweet Whole Wheat Bread,bakery,11705,80.27,True,True
+capped,35412,Select Tender Chicken with Vegetables & Brown Rice Dog Food Recipe,pets,518,79.15,True,False
+capped,36988,Low Salt Ham,deli,527,79.13,True,False
+capped,37710,Trail Mix,snacks,12068,78.25,True,True
+capped,5063,Maple & Pecan Granola Gluten Free,breakfast,663,78.13,True,False
+capped,29509,80  Vodka Holiday Edition,alcohol,1411,78.1,True,True
+capped,14636,Eggo Chocolate Chip Pancakes 12 Count,frozen,646,77.4,True,False
+capped,26047,Tuna Salad,deli,6044,76.97,False,True
+capped,1443,Strawberry and Banana Fruit Puree,babies,2221,76.81,True,True
+capped,37776,Vanilla All Natural Liquid Coffee Creamer,breakfast,868,76.38,True,False
+capped,16528,Straightshot Probiotic Oat Drink,personal care,1397,76.09,True,True
+capped,40171,Organic Sweet Vanilla Bean Nutrition Complete Protein Shake,personal care,1015,75.47,False,True
+capped,5161,Dried Mango,bulk,10150,74.71,False,True
+capped,45004,White Multifold Towels,household,1531,73.81,False,True
+capped,28309,Gourmet Pizza Three Cheese Gluten Free,frozen,2181,73.45,False,True

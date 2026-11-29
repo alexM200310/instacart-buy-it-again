@@ -1,0 +1,21 @@
+list_rank,overall_rank,product_id,product_name,department,aisle,n_purchases,n_reordered,reorder_rate
+1,1,9292,Half And Half Ultra Pasteurized,dairy eggs,milk,2921,2517,86.17
+2,2,45504,Whole Organic Omega 3 Milk,dairy eggs,milk,9108,7835,86.02
+3,5,47231,Ultra-Purified Water,beverages,water seltzer sparkling water,1489,1277,85.76
+4,9,24852,Banana,produce,fresh fruits,472565,398609,84.35
+5,13,35649,Alkalized Water,beverages,water seltzer sparkling water,582,488,83.85
+6,18,13176,Bag of Organic Bananas,produce,fresh fruits,379450,315913,83.26
+7,20,1157,Wheat Sandwich Bread,bakery,bread,1031,857,83.12
+8,35,31651,Extra Fancy Unsalted Mixed Nuts,snacks,nuts seeds dried fruit,9709,7939,81.77
+9,40,14702,Maple Honey Ham,deli,lunch meat,4109,3339,81.26
+10,49,13560,A+ Cinnamon Sweet Potato Pancakes,frozen,frozen breakfast,2547,2061,80.92
+11,61,3896,Organic Honey Sweet Whole Wheat Bread,bakery,bread,11705,9396,80.27
+12,89,35412,Select Tender Chicken with Vegetables & Brown Rice Dog Food Recipe,pets,dog food care,518,410,79.15
+13,90,36988,Low Salt Ham,deli,lunch meat,527,417,79.13
+14,114,37710,Trail Mix,snacks,trail mix snack mix,12068,9443,78.25
+15,119,5063,Maple & Pecan Granola Gluten Free,breakfast,granola,663,518,78.13
+16,120,29509,80  Vodka Holiday Edition,alcohol,spirits,1411,1102,78.1
+17,143,14636,Eggo Chocolate Chip Pancakes 12 Count,frozen,frozen breakfast,646,500,77.4
+18,169,1443,Strawberry and Banana Fruit Puree,babies,baby food formula,2221,1706,76.81
+19,194,37776,Vanilla All Natural Liquid Coffee Creamer,breakfast,cereal,868,663,76.38
+20,216,16528,Straightshot Probiotic Oat Drink,personal care,digestion,1397,1063,76.09
