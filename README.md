@@ -27,7 +27,7 @@ This project ranks products by **how often people buy them again** and recommend
 - The top 20 products are reordered **[X]%** of the time, vs. **[Y]%** for the average product.
 - **[N] of 20** products stay in the list when the floor rises to 1,000 purchases.
 - The pure top 20 is dominated by milk and half-and-half (**[14] of 20**). Capping the list at 2 products per department covers **[D]** departments and costs **[P]** percentage points of reorder rate.
-- Recommendation: **[feature the pure top 20 / the capped list] in "Buy It Again" for a one-quarter pilot.**
+- Recommendation: ** Feature the capped list of 20 products, with a maximum of 2 products per department and a minimum of 500 historical purchases per product in "Buy It Again" for a one-quarter pilot.**
 
 ---
 
