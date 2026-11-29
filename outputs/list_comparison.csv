@@ -1,0 +1,10 @@
+metric,pure_top20,capped_top20,difference_capped_minus_pure
+avg_reorder_rate_pct,84.46,80.81,-3.65
+gap_vs_baseline_pp,31.39,27.73,-3.65
+min_reorder_rate_pct,83.12,76.09,-7.03
+departments_represented,4.0,12.0,8.0
+max_products_from_one_department,14.0,2.0,-12.0
+dairy_eggs_products,14.0,2.0,-12.0
+products_shared_with_other_list,7.0,7.0,0.0
+total_prior_purchases,1020162.0,915535.0,-104627.0
+deepest_overall_rank,20.0,216.0,196.0

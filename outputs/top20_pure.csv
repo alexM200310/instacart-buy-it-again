@@ -1,0 +1,21 @@
+list_rank,overall_rank,product_id,product_name,department,aisle,n_purchases,n_reordered,reorder_rate
+1,1,9292,Half And Half Ultra Pasteurized,dairy eggs,milk,2921,2517,86.17
+2,2,45504,Whole Organic Omega 3 Milk,dairy eggs,milk,9108,7835,86.02
+3,3,43394,Organic Lactose Free Whole Milk,dairy eggs,soy lactosefree,8477,7282,85.9
+4,4,5514,Organic Homogenized Whole Milk,dairy eggs,milk,3970,3405,85.77
+5,5,47231,Ultra-Purified Water,beverages,water seltzer sparkling water,1489,1277,85.76
+6,6,29447,"Milk, Organic, Vitamin D",dairy eggs,milk,20198,17256,85.43
+7,7,38689,Organic Reduced Fat Milk,dairy eggs,milk,35663,30338,85.07
+8,8,34197,Goat Milk,dairy eggs,milk,5185,4407,85.0
+9,9,24852,Banana,produce,fresh fruits,472565,398609,84.35
+10,10,31720,Organic  Whole Milk,dairy eggs,milk,9842,8279,84.12
+11,11,39180,Organic Lowfat 1% Milk,dairy eggs,milk,14869,12488,83.99
+12,12,24521,Lowfat Goat Milk,dairy eggs,milk,1159,972,83.87
+13,13,35649,Alkalized Water,beverages,water seltzer sparkling water,582,488,83.85
+14,14,2748,Organic Reduced Fat Omega-3 Milk,dairy eggs,milk,5159,4325,83.83
+15,15,13166,"Organic Milk Reduced Fat, 2% Milkfat",dairy eggs,milk,12737,10667,83.75
+16,16,20940,Organic Low Fat Milk,dairy eggs,milk,8438,7040,83.43
+17,17,13128,Purified Alkalkine Water with Minerals pH10,beverages,water seltzer sparkling water,728,607,83.38
+18,18,13176,Bag of Organic Bananas,produce,fresh fruits,379450,315913,83.26
+19,19,36011,Organic Fat Free Milk,dairy eggs,milk,26591,22119,83.18
+20,20,1157,Wheat Sandwich Bread,bakery,bread,1031,857,83.12

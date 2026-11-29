@@ -1,0 +1,101 @@
+department,dept_rank,overall_rank,product_id,product_name,aisle,n_purchases,reorder_rate
+alcohol,1,120,29509,80  Vodka Holiday Edition,spirits,1411,78.1
+alcohol,2,444,41131,India Pale Ale,beers coolers,4245,73.07
+alcohol,3,504,45190,Vodka,spirits,5475,72.4
+alcohol,4,1018,38444,Chardonnay,white wines,6153,68.75
+alcohol,5,1126,2120,Sauvignon Blanc,white wines,8246,68.12
+babies,1,169,1443,Strawberry and Banana Fruit Puree,baby food formula,2221,76.81
+babies,2,450,33124,Healthy Kids Organic Chocolate Nutritional Shake,baby food formula,704,73.01
+babies,3,466,1134,The Red ONe: Squished Fruit Smoothies,baby food formula,781,72.86
+babies,4,479,32911,Organic Sensitivity Infant Formula with Iron,baby food formula,778,72.75
+babies,5,541,24413,Organic Strawberry Banana Fruit Yogurt Smoothie,baby food formula,3483,72.15
+bakery,1,20,1157,Wheat Sandwich Bread,bread,1031,83.12
+bakery,2,61,3896,Organic Honey Sweet Whole Wheat Bread,bread,11705,80.27
+bakery,3,64,12798,Organic Nine Grain,bread,537,80.26
+bakery,4,65,36717,Double Fiber Bread,bread,3027,80.24
+bakery,5,74,21038,Organic Spelt Tortillas,tortillas flat bread,2821,79.65
+beverages,1,5,47231,Ultra-Purified Water,water seltzer sparkling water,1489,85.76
+beverages,2,13,35649,Alkalized Water,water seltzer sparkling water,582,83.85
+beverages,3,17,13128,Purified Alkalkine Water with Minerals pH10,water seltzer sparkling water,728,83.38
+beverages,4,24,35470,Water Mineral,water seltzer sparkling water,2244,82.66
+beverages,5,27,41330,Alkaline Water,water seltzer sparkling water,568,82.57
+breakfast,1,119,5063,Maple & Pecan Granola Gluten Free,granola,663,78.13
+breakfast,2,194,37776,Vanilla All Natural Liquid Coffee Creamer,cereal,868,76.38
+breakfast,3,202,43616,Chocolate Chip Granola,granola,778,76.22
+breakfast,4,375,26094,Krave Cereal Chocolate,cereal,764,73.69
+breakfast,5,389,34755,Maple Pecan,cereal,715,73.57
+bulk,1,295,5161,Dried Mango,bulk dried fruits vegetables,10150,74.71
+bulk,2,1890,22260,Organic Rolled Oats,bulk grains rice dried goods,6380,63.98
+bulk,3,2474,7314,Organic Quick Rolled Oats,bulk grains rice dried goods,1344,61.31
+bulk,4,2964,42091,Pesto Sauce,bulk grains rice dried goods,1266,59.48
+bulk,5,3319,10540,Whole Medjool Dates,bulk dried fruits vegetables,550,58.0
+canned goods,1,576,26790,Organic AppleApple,canned fruit applesauce,16129,71.88
+canned goods,2,628,9689,Whole Hearts of Palm,canned jarred vegetables,4047,71.44
+canned goods,3,983,35188,Chia Squeeze Vitality Snack Blackberry Bliss,canned fruit applesauce,1448,68.99
+canned goods,4,1025,35112,Organic Mashups Strawberry Banana,canned fruit applesauce,607,68.7
+canned goods,5,1058,9598,Gogo Squeez Organic Apple Strawberry Applesauce on the Go,canned fruit applesauce,5508,68.5
+dairy eggs,1,1,9292,Half And Half Ultra Pasteurized,milk,2921,86.17
+dairy eggs,2,2,45504,Whole Organic Omega 3 Milk,milk,9108,86.02
+dairy eggs,3,3,43394,Organic Lactose Free Whole Milk,soy lactosefree,8477,85.9
+dairy eggs,4,4,5514,Organic Homogenized Whole Milk,milk,3970,85.77
+dairy eggs,5,6,29447,"Milk, Organic, Vitamin D",milk,20198,85.43
+deli,1,40,14702,Maple Honey Ham,lunch meat,4109,81.26
+deli,2,90,36988,Low Salt Ham,lunch meat,527,79.13
+deli,3,159,26047,Tuna Salad,prepared soups salads,6044,76.97
+deli,4,172,17027,Avocado Roll,prepared meals,5885,76.75
+deli,5,208,32442,Organic Original Tofu Veggie Burger,tofu meat alternatives,1058,76.18
+dry goods pasta,1,767,42239,Kids Mac-N-Cheezy Fish Shaped Ravioli,fresh pasta,524,70.42
+dry goods pasta,2,1019,14221,Three Cheese Ravioli In Egg Pasta,fresh pasta,707,68.74
+dry goods pasta,3,1257,34209,Three Cheese Tortellini,dry pasta,744,67.34
+dry goods pasta,4,1680,7212,Organic Quinoa Fusilli Pasta Gluten Free,dry pasta,812,65.02
+dry goods pasta,5,1988,13848,Goat Cheese & Basil Ravioli,fresh pasta,830,63.49
+frozen,1,49,13560,A+ Cinnamon Sweet Potato Pancakes,frozen breakfast,2547,80.92
+frozen,2,143,14636,Eggo Chocolate Chip Pancakes 12 Count,frozen breakfast,646,77.4
+frozen,3,266,45810,Wagon Wheels Mac + Cheese,frozen meals,587,75.13
+frozen,4,350,22308,"Bread, Gluten Free, White Sandwich",frozen breads doughs,909,74.04
+frozen,5,402,28309,Gourmet Pizza Three Cheese Gluten Free,frozen pizza,2181,73.45
+household,1,365,45004,White Multifold Towels,paper goods,1531,73.81
+household,2,642,29104,1000 Sheets Unscented Bathroom Tissue,paper goods,509,71.32
+household,3,720,34658,100% Recycled 2 Ply Jumbo Paper Towel Roll,paper goods,3708,70.74
+household,4,831,48370,Sensitive Toilet Paper,paper goods,3934,69.93
+household,5,2207,35986,2-Ply 100% Recycled Bathroom Tissue,paper goods,3792,62.55
+international,1,749,43406,Roasted Seaweed Snacks,asian foods,2202,70.53
+international,2,998,22220,Original Roasted Seaweed Snacks,asian foods,4058,68.88
+international,3,1096,16668,Bamba Peanut Snack,kosher foods,618,68.28
+international,4,1141,49488,Jasmine Green Iced Tea,asian foods,1410,68.01
+international,5,1451,5547,Roasted Sesame Seaweed Snacks,asian foods,3479,66.14
+meat seafood,1,588,46990,Ground Buffalo,packaged meat,5691,71.71
+meat seafood,2,969,20518,"Club Delight Sausage, Egg, & Cheese Sandwiches",hot dogs bacon sausage,1971,69.05
+meat seafood,3,991,47900,"Uncured, No Sugar, Hickory Smoked Bacon",hot dogs bacon sausage,4848,68.92
+meat seafood,4,1057,28590,Chicken Breast Cutlets,packaged poultry,2775,68.5
+meat seafood,5,1250,27695,Natural Chicken & Sage Breakfast Sausage,hot dogs bacon sausage,14577,67.4
+other,1,556,39461,Coffee Mate French Vanilla Creamer Packets,other,794,72.04
+other,2,1122,38662,Roasted Almond Butter,other,3976,68.13
+other,3,2044,32115,93/7 Ground Beef,other,1307,63.2
+other,4,3312,25554,Creamer,other,522,58.05
+other,5,4444,13475,Coconut Almond Granola,other,819,53.48
+pantry,1,600,46770,Raw Hummus,preserved dips spreads,557,71.63
+pantry,2,700,40849,Vegan Raw Garlic Fluffy Spread,preserved dips spreads,508,70.87
+pantry,3,1814,40826,Manhattan Style Whole Kosher Pickles,pickled goods olives,1896,64.35
+pantry,4,1875,34574,Milk Chocolate baking Chips,baking ingredients,1220,64.02
+pantry,5,1945,48965,Natural Low Sodium Creamy Peanut Butter Spread,spreads,527,63.76
+personal care,1,216,16528,Straightshot Probiotic Oat Drink,digestion,1397,76.09
+personal care,2,243,40171,Organic Sweet Vanilla Bean Nutrition Complete Protein Shake,protein meal replacements,1015,75.47
+personal care,3,834,49328,Chocolate Protein Nutritional Shake,protein meal replacements,747,69.88
+personal care,4,977,47660,Milk Chocolate Nutrition Shake,protein meal replacements,552,69.02
+personal care,5,996,1406,Vegan Nutritional Shake Sweet Vanilla Bean,protein meal replacements,1083,68.88
+pets,1,89,35412,Select Tender Chicken with Vegetables & Brown Rice Dog Food Recipe,dog food care,518,79.15
+pets,2,559,30744,Classic Tender Liver & Chicken Feast Cat Food,cat food care,629,72.02
+pets,3,626,24508,Classic Ocean Whitefish & Tuna Feast Cat Food,cat food care,536,71.46
+pets,4,669,7076,Grain Free Chicken Formula Cat Food,cat food care,1825,71.12
+pets,5,1065,10863,Grain Free Turkey & Salmon Formula Cat Food,cat food care,1560,68.46
+produce,1,9,24852,Banana,fresh fruits,472565,84.35
+produce,2,18,13176,Bag of Organic Bananas,fresh fruits,379450,83.26
+produce,3,73,47209,Organic Hass Avocado,fresh fruits,213584,79.66
+produce,4,109,8571,Baby Cucumbers,packaged produce,14399,78.35
+produce,5,127,13575,Apples,fresh fruits,12575,77.89
+snacks,1,35,31651,Extra Fancy Unsalted Mixed Nuts,nuts seeds dried fruit,9709,81.77
+snacks,2,114,37710,Trail Mix,trail mix snack mix,12068,78.25
+snacks,3,151,45051,Pub Mix,chips pretzels,4316,77.13
+snacks,4,156,1744,Mint Chocolate Chip Protein Bar,energy granola bars,1220,77.05
+snacks,5,178,39657,Milk Chocolate Almonds,candy chocolate,5019,76.63
