@@ -41,15 +41,59 @@ pip install -r requirements.txt
 
 ## Data load
 
-_To be completed by Morgan: restore the database backup in DBeaver, then run the files in `sql files/`. List the expected row counts._
+The full Instacart dataset is not committed to this repository because of its size. Two data-loading options are supported:
+
+**Option A — CSV files**
+
+1. Download the *Instacart Market Basket Analysis* dataset from Kaggle.
+2. Extract the files and place `products.csv` and `order_products__prior.csv` (or `order_products_prior.csv`) in `data/`.
+3. Place `aisles.csv` and `departments.csv` in `data/`, or use the copies already provided in `instacart dataset/`.
+
+**Option B — PostgreSQL**
+
+Use a populated PostgreSQL database containing the tables `instacart.products`, `instacart.order_products_prior`, `instacart.aisles`, and `instacart.departments`. A database backup link is provided in the `.dump File` section below. Backup accessibility and restoration from scratch have not yet been independently verified.
+
+The notebook uses PostgreSQL when the `INSTACART_DB_URL` environment variable is set; otherwise, it reads the local CSV files. The scripts in `sql files/` are analysis and validation queries, not database-loading scripts.
 
 ## Run the analysis
 
-_To be completed by Alex: which file to run, in what order._
+Run the notebook from the repository root after installing dependencies and preparing the data.
+
+**Option A — CSV files**
+
+With the required CSV files in `data/`, run:
+
+```bash
+jupyter nbconvert --to notebook --execute "python files/analysis.ipynb" --output analysis_executed.ipynb
+```
+
+**Option B — PostgreSQL**
+
+Set `INSTACART_DB_URL` to a valid SQLAlchemy connection URL for your populated Instacart PostgreSQL database. Do not commit passwords or connection strings containing credentials.
+
+Then run:
+
+```bash
+jupyter nbconvert --to notebook --execute "python files/analysis.ipynb" --output analysis_executed.ipynb
+```
+
+The notebook generates CSV tables and PNG charts in `outputs/`. On November 29, 2026, the PostgreSQL workflow ran successfully from a fresh clone (exit code 0) and reproduced the reported results. The CSV-only workflow and backup restoration from scratch have not yet been independently tested.
 
 ## Where results live
 
-_To be completed: map each number in the Results section to its file in `outputs/`._
+The notebook generates the following files in `outputs/`:
+
+- `results_summary.csv` — Key project metrics and their supporting notebook sections.
+- `eligible_population.csv` — Eligible product counts and baseline reorder rates at the 500- and 1,000-purchase thresholds.
+- `top20_pure.csv` — Original top 20 products, supporting the 84.46% average and 14 dairy eggs products.
+- `top20_capped.csv` — Department-capped top 20, supporting the 80.81% average and 12 departments represented.
+- `department_mix.csv` — Department composition of the product shortlists.
+- `list_comparison.csv` — Comparison of the original and capped lists, including the 3.65-percentage-point difference.
+- `stability_check_summary.csv` — Results at the 1,000-purchase threshold, including 18 of 20 original products retained and 14 of 20 capped products retained.
+- `stability_check_detail.csv` — Product-level changes between the 500- and 1,000-purchase rankings.
+- `top5_by_department.csv` — Additional high-ranking products within each department.
+
+Figures `fig1_top20_pure.png` through `fig4_reorder_rate_distribution.png` visualize the rankings, department composition, and reorder-rate distribution.
 
 ## Repo layout
 
@@ -59,7 +103,7 @@ instacart-buy-it-again/
 ├── data/             local data only (not committed)
 ├── outputs/          generated tables and charts
 ├── sql files/        SQL data pulls
-├── src/              Python analysis code
+├── python files/    Python analysis notebook (analysis.ipynb)
 ├── README.md
 └── requirements.txt
 ```
