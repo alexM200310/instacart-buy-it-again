@@ -1,14 +1,14 @@
-# Instacart "Buy It Again" analysis (src/buy_it_again_analysis.ipynb)
-# Tested with Python 3.11-3.13: pandas 2.2 and 3.0, matplotlib 3.9-3.11, seaborn 0.13.
-pandas>=2.0
-numpy>=1.26
-matplotlib>=3.8
-seaborn>=0.13
+# Instacart "Buy It Again" analysis (python files/analysis.ipynb)
+# Tested from a fresh clone with Python 3.14 on macOS.
+pandas==3.1.1
+numpy==2.5.5
+matplotlib==3.11.2
+seaborn==0.13.2
 
 # PostgreSQL connection (only needed when INSTACART_DB_URL is set)
-sqlalchemy>=2.0
-psycopg[binary]>=3.1
+sqlalchemy==2.1.9
+psycopg[binary]==3.3.9
 
 # Running the notebook (Kernel -> Restart & Run All, or jupyter nbconvert --execute)
-jupyter
-ipykernel
+jupyter==1.1.1
+ipykernel==7.4.0
