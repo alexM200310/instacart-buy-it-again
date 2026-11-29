@@ -1,0 +1,19 @@
+result_id,description,value,unit,notebook_section,output_file,check
+eligible_products_500,Eligible products (500+ purchases),8266.0,products,R1,eligible_population.csv,matches SQL
+baseline_500,"Baseline avg reorder rate, eligible products (500+)",53.08,%,R1,eligible_population.csv,matches SQL
+eligible_products_1000,"Eligible products (1,000+ purchases)",5050.0,products,R1,eligible_population.csv,matches SQL
+baseline_1000,"Baseline avg reorder rate, eligible products (1,000+)",55.35,%,R1,eligible_population.csv,matches SQL
+pure_avg_500,Pure top-20 avg reorder rate,84.46,%,R2,top20_pure.csv,matches SQL
+pure_gap_pp,Pure top-20 gap vs. baseline,31.39,pp,R2,list_comparison.csv,new in Python
+dairy_eggs_in_pure,Pure top 20 products from dairy eggs,14.0,of 20,R2,top20_pure.csv,matches SQL
+milk_or_hh_in_pure,Pure top 20 products that are milk or half-and-half,14.0,of 20,R2,top20_pure.csv,new in Python
+pure_departments,Departments in pure top 20,4.0,departments,R2,list_comparison.csv,new in Python
+capped_avg_500,Capped top-20 avg reorder rate,80.81,%,R3,top20_capped.csv,new in Python
+capped_gap_pp,Capped top-20 gap vs. baseline,27.73,pp,R3,list_comparison.csv,new in Python
+capped_departments,Departments in capped top 20,12.0,departments,R3,list_comparison.csv,new in Python
+variety_cost_pp,Reorder-rate cost of the department cap (pure avg - capped avg),3.65,pp,R4,list_comparison.csv,new in Python
+lists_shared_products,Products in both lists,7.0,of 20,R4,list_comparison.csv,new in Python
+pure_kept_at_1000,"Pure top 20 products kept at 1,000+ floor",18.0,of 20,R5,stability_check_summary.csv,matches SQL
+pure_avg_1000,"Pure top-20 avg reorder rate at 1,000+ floor",84.39,%,R5,stability_check_summary.csv,matches SQL
+capped_kept_at_1000,"Capped top 20 products kept at 1,000+ floor",14.0,of 20,R5,stability_check_summary.csv,new in Python
+capped_avg_1000,"Capped top-20 avg reorder rate at 1,000+ floor",79.96,%,R5,stability_check_summary.csv,new in Python
