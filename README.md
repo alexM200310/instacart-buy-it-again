@@ -112,9 +112,8 @@ instacart-buy-it-again/
 
 ## How we use AI
 
-We use **free-tier Claude** for a "second pair of eyes" for our findings and to help draft templates
-
-All analysis, numbers and the recommendation are written by the team.
+The full AI prompt, response, and team review edits are documented in `ai/prompts/`.
+We use free-tier Claude in an Editor role to review and improve the clarity, wording, and presentation of our team's analysis. The team independently validates all numerical results and retains responsibility for the analysis, interpretation, and final recommendation.
 
 ---
 
