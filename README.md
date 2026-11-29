@@ -49,13 +49,13 @@ _To be completed by Alex: which file to run, in what order._
 
 ## Where results live
 
--'outputs/top20_pure.csv' - The pure top-20 product list, supporting the 84.46% average reorder rate.
--'outputs/top20_capped.csv' - The top 20 products selected with a maximum of 2 per department, supporting the 80.81% average reorder rate.
--'outputs/eligible_population.csv' - Eligible products and their reorder rates, supporting the 53.08% baseline average.
--'outputs/department-mix.csv' - Department composition of the shortlists, supporting the 14 dairy and eggs products in the pure list and 12 departments in the capped list. 
--'outputs/list_comparison.csv' - Comparison of the pure and capped list, supporting the 3.65-percentage-point difference.
--'outputs/stability_check_summary.csv' - Summary of the 500 versus 1000 purchase threshold comparison, including the 18-of-20 overlap for the pure list.
--'outputs/stability_check_details.csv' - Product-level details showing which products enter or leave each shortlist when the threshold changes.
+- 'outputs/top20_pure.csv' - The pure top-20 product list, supporting the 84.46% average reorder rate.
+- 'outputs/top20_capped.csv' - The top 20 products selected with a maximum of 2 per department, supporting the 80.81% average reorder rate.
+- 'outputs/eligible_population.csv' - Eligible products and their reorder rates, supporting the 53.08% baseline average.
+- 'outputs/department-mix.csv' - Department composition of the shortlists, supporting the 14 dairy and eggs products in the pure list and 12 departments in the capped list. 
+- 'outputs/list_comparison.csv' - Comparison of the pure and capped list, supporting the 3.65-percentage-point difference.
+- 'outputs/stability_check_summary.csv' - Summary of the 500 versus 1000 purchase threshold comparison, including the 18-of-20 overlap for the pure list.
+- 'outputs/stability_check_details.csv' - Product-level details showing which products enter or leave each shortlist when the threshold changes.
 
 ## Repo layout
 
