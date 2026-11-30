@@ -34,3 +34,5 @@ File Name |
 
 09_top_20_avg_reorder_1000_min |
     Calculates the unweighted mean reorder rate across the top 20 products under a minimum threshold of 1000 prior-order purchases.
+10_product_stats_for_python |
+    Returns one row per product with total prior-order purchases, number of reorders, and aisle and department names. Input to the Python analysis notebook (no filters applied).
